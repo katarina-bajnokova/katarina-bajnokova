@@ -5,6 +5,7 @@
 
 <p align="center">
   <img src="assets/badge-brussels.svg" alt="Based in Brussels" height="40" />
+  <a href="https://www.linkedin.com/in/katarina-bajnokova/"><img src="assets/badge-linkedin.svg" alt="Connect on LinkedIn" height="40" /></a>
 </p>
 
 ---
