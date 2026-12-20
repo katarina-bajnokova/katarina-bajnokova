@@ -1,6 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
   <title id="t">Welcome to my realm</title>
   <desc id="d">Katarina, Digital Solutions Developer in Brussels</desc>
+  <style>
+    .w1 { animation: drift 14s linear infinite; }
+    .w2 { animation: drift 9s linear infinite reverse; }
+    @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-1200px); } }
+    .title { animation: rise 1.4s ease-out both; }
+    .sub { animation: rise 1.4s ease-out 0.4s both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    .s { animation: twinkle 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .s2 { animation-delay: 0.8s; } .s3 { animation-delay: 1.6s; } .s4 { animation-delay: 2.3s; }
+    @keyframes twinkle { 0%, 100% { opacity: 0.35; transform: scale(0.8); } 50% { opacity: 1; transform: scale(1.15); } }
+    @media (prefers-reduced-motion: reduce) {
+      .w1, .w2, .title, .sub, .s { animation: none; }
+    }
+  </style>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#F3D9D3"/>
@@ -11,10 +25,15 @@
   </defs>
   <g clip-path="url(#r)">
     <rect width="1200" height="260" fill="url(#bg)"/>
-    <path d="M0 215 C 180 185, 360 245, 600 215 S 1000 185, 1200 212 V 260 H 0 Z" fill="#A47864" opacity="0.35"/>
-    <path d="M0 235 C 220 215, 420 258, 640 236 S 1020 214, 1200 238 V 260 H 0 Z" fill="#A47864" opacity="0.5"/>
+    <path class="w1" d="M0 212 C150 190 450 234 600 212 C750 190 1050 234 1200 212 C1350 190 1650 234 1800 212 C1950 190 2250 234 2400 212 V260 H0 Z" fill="#A47864" opacity="0.3"/>
+    <path class="w2" d="M0 234 C150 220 450 248 600 234 C750 220 1050 248 1200 234 C1350 220 1650 248 1800 234 C1950 220 2250 248 2400 234 V260 H0 Z" fill="#A47864" opacity="0.45"/>
   </g>
-  <text x="600" y="112" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#3E2A20">Welcome to my realm</text>
-  <text x="600" y="162" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" fill="#3E2A20">Katarina · Digital Solutions Developer · Brussels</text>
-  <g fill="#8B5E4B" font-family="'Segoe UI Symbol', 'DejaVu Sans', sans-serif"><text x="150" y="85" font-size="26">✦</text><text x="1030" y="70" font-size="18">✦</text><text x="1055" y="120" font-size="28">✦</text><text x="115" y="135" font-size="16">✦</text></g>
+  <g fill="#8B5E4B" font-family="'Segoe UI Symbol', 'DejaVu Sans', sans-serif">
+    <text class="s" x="150" y="85" font-size="26">✦</text>
+    <text class="s s2" x="1030" y="70" font-size="18">✦</text>
+    <text class="s s3" x="1055" y="120" font-size="28">✦</text>
+    <text class="s s4" x="115" y="135" font-size="16">✦</text>
+  </g>
+  <text class="title" x="600" y="112" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#3E2A20">Welcome to my realm</text>
+  <text class="sub" x="600" y="162" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" fill="#3E2A20">Katarina · Digital Solutions Developer · Brussels</text>
 </svg>
