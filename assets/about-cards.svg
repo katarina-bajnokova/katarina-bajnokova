@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="426" viewBox="0 0 1200 426" role="img" aria-labelledby="t">
-  <title id="t">Highlights: 15+ SharePoint Team Hub components built and deployed; about 30 colleagues use the Team Hub and its Copilot agent; I lead our AI policy and governance (GDPR, EU AI Act); 38 platform providers assessed and 6 shortlisted for demos; accessibility-first design and front-end development (WCAG); 5 languages: Slovak, Hungarian, English, Czech, French.</title>
+  <title id="t">Highlights: React is my home base, with TypeScript and Vite; 15+ SharePoint SPFx components I built and shipped at work; Copilot agents and AI tools that help teams work smarter; accessible by default (WCAG) in everything I build; UX design background, from research to prototype; 5 languages: Slovak, Hungarian, English, Czech, French.</title>
   <style>
     .tile { animation: up 0.9s ease-out both; }
     @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
@@ -11,37 +11,37 @@
   <g class="tile" style="animation-delay:0.00s">
     <rect x="2" y="2" width="372" height="192" rx="20" fill="url(#g)" stroke="#C99A8A" stroke-width="2"/>
     <text class="spark" x="334" y="44" font-size="22" fill="#A47864" style="animation-delay:0.0s">✦</text>
-    <text x="30" y="84" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#7A4E3C">15+</text>
-    <text x="30" y="132" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">Team Hub components I built</text>
-    <text x="30" y="162" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">and deployed with SPFx</text>
+    <text x="30" y="84" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#7A4E3C">React</text>
+    <text x="30" y="132" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">is my home base, with</text>
+    <text x="30" y="162" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">TypeScript and Vite</text>
   </g>
   <g class="tile" style="animation-delay:0.15s">
     <rect x="414" y="2" width="372" height="192" rx="20" fill="url(#g)" stroke="#C99A8A" stroke-width="2"/>
     <text class="spark" x="746" y="44" font-size="22" fill="#A47864" style="animation-delay:0.5s">✦</text>
-    <text x="442" y="84" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#7A4E3C">~30</text>
-    <text x="442" y="132" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">colleagues use my Team Hub</text>
-    <text x="442" y="162" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">and its Copilot agent</text>
+    <text x="442" y="84" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#7A4E3C">15+</text>
+    <text x="442" y="132" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">SharePoint SPFx components</text>
+    <text x="442" y="162" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">I built and shipped at work</text>
   </g>
   <g class="tile" style="animation-delay:0.30s">
     <rect x="826" y="2" width="372" height="192" rx="20" fill="url(#g)" stroke="#C99A8A" stroke-width="2"/>
     <text class="spark" x="1158" y="44" font-size="22" fill="#A47864" style="animation-delay:1.0s">✦</text>
     <text x="854" y="84" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#7A4E3C">AI</text>
-    <text x="854" y="132" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">I lead our AI policy and</text>
-    <text x="854" y="162" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">governance (GDPR, EU AI Act)</text>
+    <text x="854" y="132" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">Copilot agents and AI tools</text>
+    <text x="854" y="162" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">that help teams work smarter</text>
   </g>
   <g class="tile" style="animation-delay:0.45s">
     <rect x="2" y="230" width="372" height="192" rx="20" fill="url(#g)" stroke="#C99A8A" stroke-width="2"/>
     <text class="spark" x="334" y="272" font-size="22" fill="#A47864" style="animation-delay:1.5s">✦</text>
-    <text x="30" y="312" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#7A4E3C">38→6</text>
-    <text x="30" y="360" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">platform providers assessed</text>
-    <text x="30" y="390" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">then shortlisted for demos</text>
+    <text x="30" y="312" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#7A4E3C">WCAG</text>
+    <text x="30" y="360" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">accessible by default,</text>
+    <text x="30" y="390" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">in everything I build</text>
   </g>
   <g class="tile" style="animation-delay:0.60s">
     <rect x="414" y="230" width="372" height="192" rx="20" fill="url(#g)" stroke="#C99A8A" stroke-width="2"/>
     <text class="spark" x="746" y="272" font-size="22" fill="#A47864" style="animation-delay:2.0s">✦</text>
-    <text x="442" y="312" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#7A4E3C">WCAG</text>
-    <text x="442" y="360" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">accessibility-first design</text>
-    <text x="442" y="390" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">and front-end development</text>
+    <text x="442" y="312" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#7A4E3C">UX</text>
+    <text x="442" y="360" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">design background, from</text>
+    <text x="442" y="390" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">research to prototype</text>
   </g>
   <g class="tile" style="animation-delay:0.75s">
     <rect x="826" y="230" width="372" height="192" rx="20" fill="url(#g)" stroke="#C99A8A" stroke-width="2"/>
