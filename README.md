@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F3D9D3,50:D9A9A0,100:A47864&height=170&section=header&text=Hi,%20I'm%20Katarina&fontColor=3E2A20&fontSize=44&fontAlignY=38&desc=Digital%20Solutions%20Developer%20%C2%B7%20Brussels&descAlignY=60&descSize=18&descColor=3E2A20&animation=fadeIn" alt="Hi, I'm Katarina" width="100%" />
+  <img src="assets/banner.svg" alt="Hi, I'm Katarina. Digital Solutions Developer, Brussels" width="100%" />
 </p>
 
 <p align="center">
@@ -66,7 +66,7 @@ Weekly internship log with a typed content schema, RSS and auto-deploy.<br/>
 
 <p align="center"><sub>Thanks for stopping by. Always happy to talk about digital tools, AI in the workplace and good coffee ☕</sub></p>
 
-<!-- Footer wave -->
+<!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A47864,50:D9A9A0,100:F3D9D3&height=90&section=footer" width="100%" alt="" />
+  <img src="assets/footer.svg" alt="" width="100%" />
 </p>
