@@ -12,14 +12,11 @@
 
 ### ☕ About me
 
-I'm the **Digital Solutions Developer & Operations Officer** at [EHPA](https://ehpa.org/). I like turning messy processes into simple tools people actually use.
+I'm the **Digital Solutions Developer & Operations Officer** at [EHPA](https://ehpa.org/) in Brussels. I like turning messy processes into simple tools people actually use, and helping teams adopt AI responsibly.
 
-- 🛠️ Built and deployed a SharePoint **Team Hub** (SPFx, 15+ components) used by ~30 colleagues
-- 🤖 Built a **Copilot agent** grounded in the Team Hub, so colleagues find answers faster
-- 📋 Lead my organisation's **AI policy**, AI trainings and guides
-- ⚙️ Automate workflows with **Power Automate, Power Apps and Forms**
-- 🎓 Master's work: training models on **Hugging Face** with course datasets
-- 🌍 Slovak · Hungarian · English · Czech · French
+<p align="center">
+  <img src="assets/about-highlights.svg" width="100%" alt="Highlights: 15+ SharePoint Team Hub components built and deployed; about 30 colleagues use the Team Hub and its Copilot agent; I lead our AI policy, trainings and guides; Power Automate, Power Apps and Forms automations; Hugging Face model training in my Master's; 5 languages: Slovak, Hungarian, English, Czech, French." />
+</p>
 
 ### ✦ Toolkit
 
