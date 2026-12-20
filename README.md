@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="assets/banner.svg" alt="Welcome to my realm. Katarina, Digital Solutions Developer in Brussels" width="100%" />
+  <img src="assets/banner-realm.svg" alt="Welcome to my realm. Katarina, Digital Solutions Developer in Brussels" width="100%" />
 </p>
 
 <p align="center">
