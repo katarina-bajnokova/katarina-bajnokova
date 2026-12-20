@@ -15,8 +15,12 @@
 I'm the **Digital Solutions Developer & Operations Officer** at [EHPA](https://ehpa.org/) in Brussels. I like turning messy processes into simple tools people actually use, and helping teams adopt AI responsibly.
 
 <p align="center">
-  <img src="assets/about-highlights.svg" width="100%" alt="Highlights: 15+ SharePoint Team Hub components built and deployed; about 30 colleagues use the Team Hub and its Copilot agent; I lead our AI policy, trainings and guides; Power Automate, Power Apps and Forms automations; Hugging Face model training in my Master's; 5 languages: Slovak, Hungarian, English, Czech, French." />
+  <img src="assets/about-highlights-v2.svg" width="100%" alt="Highlights: 15+ SharePoint Team Hub components built and deployed; about 30 colleagues use the Team Hub and its Copilot agent; I lead our AI policy and governance (GDPR, EU AI Act); 38 platform providers assessed and 6 shortlisted for demos; accessibility-first design and front-end development (WCAG); 5 languages: Slovak, Hungarian, English, Czech, French." />
 </p>
+
+**Currently learning:** Professional Master's in Advanced Digital Technologies for Business (AI, cloud, cybersecurity, data science), plus a part-time Bachelor's in Computer Science at EPHEC.
+
+**Background:** Bachelor's in Information Management & Multimedia, graduated with distinction · Google UX Design, WCAG and IT Support certificates.
 
 ### ✦ Toolkit
 
