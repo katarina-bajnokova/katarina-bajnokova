@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64" role="img" aria-label="Selected work"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F8E4DF"/><stop offset="1" stop-color="#EDCFC7"/></linearGradient></defs><style>
+ .in { animation: up .9s ease-out both; }
+ @keyframes up { from { opacity:0; transform: translateY(10px);} to { opacity:1; transform: translateY(0);} }
+ .spark { animation: tw 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+ @keyframes tw { 0%,100% { opacity:.4; transform: scale(.85);} 50% { opacity:1; transform: scale(1.1);} }
+ @media (prefers-reduced-motion: reduce) { .in, .spark { animation: none; } }
+</style>
+<g class="in"><rect x="2" y="6" width="328" height="52" rx="26" fill="url(#g)" stroke="#C99A8A" stroke-width="2"/>
+<text class="spark" x="22" y="43" font-size="24" fill="#A47864" font-family="'Segoe UI Symbol','DejaVu Sans',sans-serif">✦</text>
+<text x="56" y="43" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#5C3A2C">Selected work</text>
+<rect x="344" y="31" width="554" height="3" rx="1.5" fill="#C99A8A"/></g></svg>

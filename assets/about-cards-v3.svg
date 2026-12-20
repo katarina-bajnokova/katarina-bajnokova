@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="426" viewBox="0 0 1200 426" role="img" aria-labelledby="t">
-  <title id="t">Highlights: React is my home base, with Vite, Sass and Astro; interactive 3D scenes with Three.js and React Three Fiber; in-browser face analysis with MediaPipe and TensorFlow.js; a component library in Storybook with accessibility checks; GitHub Actions deploys my sites to GitHub Pages; 5 languages: Slovak, Hungarian, English, Czech, French.</title>
+  <title id="t">Highlights: React is my home base, with Vite, Sass and Astro; UX design background, from research to prototype; in-browser face analysis with MediaPipe and TensorFlow.js; a component library in Storybook with accessibility checks; GitHub Actions deploys my sites to GitHub Pages; 5 languages: Slovak, Hungarian, English, Czech, French.</title>
   <style>
     .tile { animation: up 0.9s ease-out both; }
     @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
@@ -18,9 +18,9 @@
   <g class="tile" style="animation-delay:0.15s">
     <rect x="414" y="2" width="372" height="192" rx="20" fill="url(#g)" stroke="#C99A8A" stroke-width="2"/>
     <text class="spark" x="746" y="44" font-size="22" fill="#A47864" style="animation-delay:0.5s">✦</text>
-    <text x="442" y="84" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#7A4E3C">3D</text>
-    <text x="442" y="132" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">interactive scenes with</text>
-    <text x="442" y="162" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">Three.js and R3F</text>
+    <text x="442" y="84" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#7A4E3C">UX</text>
+    <text x="442" y="132" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">design background, from</text>
+    <text x="442" y="162" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">research to prototype</text>
   </g>
   <g class="tile" style="animation-delay:0.30s">
     <rect x="826" y="2" width="372" height="192" rx="20" fill="url(#g)" stroke="#C99A8A" stroke-width="2"/>
