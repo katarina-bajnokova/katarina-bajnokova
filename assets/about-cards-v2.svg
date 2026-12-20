@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="426" viewBox="0 0 1200 426" role="img" aria-labelledby="t">
-  <title id="t">Highlights: React is my home base, with TypeScript and Vite; 15+ SharePoint SPFx components I built and shipped at work; Copilot agents and AI tools that help teams work smarter; accessible by default (WCAG) in everything I build; UX design background, from research to prototype; 5 languages: Slovak, Hungarian, English, Czech, French.</title>
+  <title id="t">Highlights: React is my home base, with Vite, Sass and Astro; interactive 3D scenes with Three.js and React Three Fiber; in-browser face analysis with MediaPipe and TensorFlow.js; a component library in Storybook with accessibility checks; GitHub Actions deploys my sites to GitHub Pages; 5 languages: Slovak, Hungarian, English, Czech, French.</title>
   <style>
     .tile { animation: up 0.9s ease-out both; }
     @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
@@ -12,36 +12,36 @@
     <rect x="2" y="2" width="372" height="192" rx="20" fill="url(#g)" stroke="#C99A8A" stroke-width="2"/>
     <text class="spark" x="334" y="44" font-size="22" fill="#A47864" style="animation-delay:0.0s">✦</text>
     <text x="30" y="84" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#7A4E3C">React</text>
-    <text x="30" y="132" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">is my home base, with</text>
-    <text x="30" y="162" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">TypeScript and Vite</text>
+    <text x="30" y="132" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">is my home base,</text>
+    <text x="30" y="162" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">with Vite, Sass and Astro</text>
   </g>
   <g class="tile" style="animation-delay:0.15s">
     <rect x="414" y="2" width="372" height="192" rx="20" fill="url(#g)" stroke="#C99A8A" stroke-width="2"/>
     <text class="spark" x="746" y="44" font-size="22" fill="#A47864" style="animation-delay:0.5s">✦</text>
-    <text x="442" y="84" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#7A4E3C">15+</text>
-    <text x="442" y="132" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">SharePoint SPFx components</text>
-    <text x="442" y="162" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">I built and shipped at work</text>
+    <text x="442" y="84" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#7A4E3C">3D</text>
+    <text x="442" y="132" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">interactive scenes with</text>
+    <text x="442" y="162" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">Three.js and R3F</text>
   </g>
   <g class="tile" style="animation-delay:0.30s">
     <rect x="826" y="2" width="372" height="192" rx="20" fill="url(#g)" stroke="#C99A8A" stroke-width="2"/>
     <text class="spark" x="1158" y="44" font-size="22" fill="#A47864" style="animation-delay:1.0s">✦</text>
     <text x="854" y="84" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#7A4E3C">AI</text>
-    <text x="854" y="132" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">Copilot agents and AI tools</text>
-    <text x="854" y="162" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">that help teams work smarter</text>
+    <text x="854" y="132" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">in-browser face analysis with</text>
+    <text x="854" y="162" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">MediaPipe and TensorFlow.js</text>
   </g>
   <g class="tile" style="animation-delay:0.45s">
     <rect x="2" y="230" width="372" height="192" rx="20" fill="url(#g)" stroke="#C99A8A" stroke-width="2"/>
     <text class="spark" x="334" y="272" font-size="22" fill="#A47864" style="animation-delay:1.5s">✦</text>
-    <text x="30" y="312" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#7A4E3C">WCAG</text>
-    <text x="30" y="360" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">accessible by default,</text>
-    <text x="30" y="390" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">in everything I build</text>
+    <text x="30" y="312" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#7A4E3C">UI kit</text>
+    <text x="30" y="360" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">a component library in</text>
+    <text x="30" y="390" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">Storybook, with a11y checks</text>
   </g>
   <g class="tile" style="animation-delay:0.60s">
     <rect x="414" y="230" width="372" height="192" rx="20" fill="url(#g)" stroke="#C99A8A" stroke-width="2"/>
     <text class="spark" x="746" y="272" font-size="22" fill="#A47864" style="animation-delay:2.0s">✦</text>
-    <text x="442" y="312" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#7A4E3C">UX</text>
-    <text x="442" y="360" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">design background, from</text>
-    <text x="442" y="390" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">research to prototype</text>
+    <text x="442" y="312" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#7A4E3C">CI/CD</text>
+    <text x="442" y="360" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#3E2A20">GitHub Actions deploys</text>
+    <text x="442" y="390" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#3E2A20">my sites to GitHub Pages</text>
   </g>
   <g class="tile" style="animation-delay:0.75s">
     <rect x="826" y="230" width="372" height="192" rx="20" fill="url(#g)" stroke="#C99A8A" stroke-width="2"/>
