@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="44" viewBox="0 0 210 44" role="img" aria-label="Based in Brussels">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#F3D9D3"/><stop offset="1" stop-color="#E4BCB3"/></linearGradient></defs>
+  <rect x="1" y="1" width="208" height="42" rx="21" fill="url(#g)" stroke="#C99A8A" stroke-width="1.5"/>
+  <path transform="translate(18 11)" fill="#6F4E3D" d="M11 0C6 0 2 4 2 9c0 6.5 9 13.5 9 13.5S20 15.5 20 9c0-5-4-9-9-9zm0 12.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z"/>
+  <text x="50" y="28" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#3E2A20">Based in Brussels</text>
+</svg>

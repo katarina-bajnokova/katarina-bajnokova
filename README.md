@@ -4,8 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Based_in-Brussels-A8505F?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Brussels" />
-  <img src="https://komarev.com/ghpvc/?username=katarina-bajnokova&color=A8505F&style=for-the-badge&label=Profile+views" alt="Profile views" />
+  <img src="assets/badge-brussels.svg" alt="Based in Brussels" height="40" />
 </p>
 
 ---
@@ -29,11 +28,11 @@ I'm the **Digital Solutions Developer & Operations Officer** at [EHPA](https://e
   <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode&theme=light" alt="Tools" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL" />
-  <img src="https://img.shields.io/badge/SharePoint_SPFx-0078D4?style=flat-square&logo=microsoftsharepoint&logoColor=white" alt="SharePoint SPFx" />
-  <img src="https://img.shields.io/badge/Power_Platform-742774?style=flat-square&logo=powerapps&logoColor=white" alt="Power Platform" />
+  <img src="https://img.shields.io/badge/SQL-6F4E3D?style=flat-square" alt="SQL" />
+  <img src="https://img.shields.io/badge/SharePoint_SPFx-6F4E3D?style=flat-square&logo=microsoftsharepoint&logoColor=white" alt="SharePoint SPFx" />
+  <img src="https://img.shields.io/badge/Power_Platform-6F4E3D?style=flat-square&logo=powerapps&logoColor=white" alt="Power Platform" />
   <img src="https://img.shields.io/badge/Microsoft_Copilot-6F4E3D?style=flat-square&logo=githubcopilot&logoColor=white" alt="Copilot" />
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Hugging_Face-6F4E3D?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face" />
 </p>
 
 ### ✦ Selected work
